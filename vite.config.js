@@ -8,5 +8,5 @@ export default defineConfig({
     react(),
     tailwindcss()
   ],
-  base: "/pega-game-store/",
+  // base: "https://sashenkaze.github.io/pega-game-store/",
 })

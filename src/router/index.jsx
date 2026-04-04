@@ -16,7 +16,7 @@ const router = createBrowserRouter([
       { path: "store/:storeID", element: <Store /> },
       { path: "checkout", element: <Checkout /> },
       { path: "library", element: <Library /> },
-      { path: "*", element: <h1>Page Not Found</h1> },
+      // { path: "*", element: <h1>Page Not Found</h1> },
     ]
   }
 ])
