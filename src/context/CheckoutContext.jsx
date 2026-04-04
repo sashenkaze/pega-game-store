@@ -15,8 +15,7 @@ export default function CheckoutProvider({ children }) {
 
     return (
         <CheckoutContext.Provider
-            value={{ checkoutItems, initCheckout, clearCheckout }}
-        >
+            value={{ checkoutItems, initCheckout, clearCheckout }}>
             {children}
         </CheckoutContext.Provider>
     );

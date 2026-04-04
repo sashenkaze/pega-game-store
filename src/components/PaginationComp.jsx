@@ -10,8 +10,7 @@ export default function PaginationComp({ page, setPage, totalPages }) {
         currentPage={page}
         totalPages={totalPages}
         onPageChange={setPage}
-        showIcons
-      />
+        showIcons />
     </div>
   )
 }

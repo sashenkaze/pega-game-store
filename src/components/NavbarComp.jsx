@@ -28,7 +28,7 @@ export default function NavbarComp() {
     }, [])
 
     return (
-        <Navbar fluid className="px-10 py-5 bg-slate-900 border-b border-slate-800">
+        <Navbar fluid className="px-10 py-5 bg-slate-900 border-b border-slate-800 sticky top-0 w-full z-1">
             <NavbarBrand>
                 <Link to="/" className="flex items-center gap-2">
                     <img src={imageLogo} className="h-20 absolute w-auto max-w-none" alt="Logo" />

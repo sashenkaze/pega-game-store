@@ -5,7 +5,6 @@ export default function SearchComp({ search, setSearch, setPage }) {
             onChange={e => {
                 setSearch(e.target.value)
                 setPage(1)
-            }}
-        />
+            }} />
     )
 }

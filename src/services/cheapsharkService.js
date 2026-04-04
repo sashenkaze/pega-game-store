@@ -3,7 +3,6 @@ const BASE_URL = "https://www.cheapshark.com/api/1.0"
 // untuk daftar store
 export async function fetchStores() {
   const res = await fetch(`${BASE_URL}/stores`)
-  if (!res.ok) throw new Error("Failed to fetch stores")
   return res.json()
 }
 
@@ -18,7 +17,7 @@ export async function fetchDealsByStore(storeID) {
 // nampilin random deals
 export async function fetchRandomDeals(limit = 4) {
   const res = await fetch(
-    `${BASE_URL}/deals?pageSize=${limit}&sortBy=Deal Rating`
+    `${BASE_URL}/deals?pageSize=${limit}&sortBy=DealRating`
   )
   return res.json()
 }

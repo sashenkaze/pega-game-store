@@ -21,8 +21,7 @@ export default function FilterComp({
                         setMaxPrice(Number(e.target.value))
                         setPage(1)
                     }}
-                    className="w-full accent-sky-400 h-1"
-                />
+                    className="w-full accent-sky-400 h-1" />
             </div>
 
             <div>
